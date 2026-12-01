@@ -1,143 +1,143 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T02:51:52.445Z",
+  "generated_at": "2026-12-01T02:43:36.263Z",
   "items": [
     {
-      "event_id": "olive-young-2026-awards-20261129",
+      "event_id": "mfds-cosmetic-advertising-guidance-20261130",
       "section": "featured",
       "domain": "beauty",
-      "category": "韩国美妆零售",
+      "category": "韩国美妆监管",
       "quality_level": "重点动态",
-      "published_at": "2026-11-29T09:19:00+09:00",
-      "headline": "Olive Young 公布 2026 美妆与健康榜单，并开启年末促销",
-      "summary": "Olive Young 依据约1.9亿笔顾客购买数据评选出38个类别的158款商品，年末促销从11月29日持续到12月5日。",
-      "why_it_matters": "新设健康生活类别，全球美妆也独立设奖，便于观察韩国本土与海外客群的消费差异。",
-      "primary_source": "CJ Olive Young",
-      "primary_url": "https://corp.oliveyoung.com/ko/newsroom/press/386",
+      "published_at": "2026-11-30T11:00:00+09:00",
+      "headline": "韩国食药处修订化妆品标签与广告指引",
+      "summary": "韩国食药处11月30日发布修订指引，明确可能被误读为医疗功效或人体改善的宣传用语示例，并细化成分含量和浓度的标注方式。",
+      "why_it_matters": "韩国市场的商品详情、广告及直播文案可依据修订指引复核功效措辞与成分标注。",
+      "primary_source": "韩国食药处",
+      "primary_url": "https://www.mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50552&srchFr=&srchTo=&srchTp=&srchWord=",
       "independent_source_count": 1,
       "evidence_has_primary": true,
       "verification_status": "verified",
       "evidence_sources": [
         {
-          "name": "CJ Olive Young",
-          "url": "https://corp.oliveyoung.com/ko/newsroom/press/386",
+          "name": "韩国食药处",
+          "url": "https://www.mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50552&srchFr=&srchTo=&srchTp=&srchWord=",
           "kind": "primary"
         },
         {
-          "name": "电子新闻",
-          "url": "https://www.etnews.com/20261129000026",
+          "name": "韩联社",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261130070100017",
           "kind": "independent"
         }
       ]
     },
     {
-      "event_id": "naming-high-dew-new-shades-launch-20261129",
+      "event_id": "kuoca-dark-cherry-rum-launch-20261130",
       "section": "beauty",
       "domain": "beauty",
-      "category": "韩国彩妆新品",
+      "category": "韩国香氛新品",
+      "quality_level": "常规更新",
+      "published_at": "2026-11-30T11:16:01+09:00",
+      "headline": "KUOCA 首发 Dark Cherry Rum 浓香水",
+      "summary": "KUOCA 于11月30日在品牌官网和现代百货首尔店首发这款香水。官网标注规格50毫升，售价15万韩元。",
+      "why_it_matters": "品牌以自营电商和精选百货门店同步首发，兼顾线上成交和线下试香。",
+      "primary_source": "KUOCA",
+      "primary_url": "https://m.kuoca.com/product/detail.html?product_no=416",
+      "independent_source_count": 1,
+      "evidence_has_primary": true,
+      "verification_status": "verified",
+      "evidence_sources": [
+        {
+          "name": "KUOCA",
+          "url": "https://m.kuoca.com/product/detail.html?product_no=416",
+          "kind": "primary"
+        },
+        {
+          "name": "Edaily",
+          "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02181206645650968",
+          "kind": "independent"
+        }
+      ]
+    },
+    {
+      "event_id": "apr-medicube-maxtri-announcement-20261129",
+      "section": "beauty",
+      "domain": "beauty",
+      "category": "韩国美妆企业",
       "quality_level": "常规更新",
       "published_at": "2026-11-29T00:00:00+09:00",
-      "headline": "NAMING 在 Olive Young 首发 High Dew Lip Glaze 三款新色",
-      "summary": "NAMING 联合彩妆创作者 MYU 推出三款低饱和新色，11月29日在 Olive Young 首发。",
-      "why_it_matters": "可跟踪低饱和唇妆的新品表现，以及创作者联名和渠道首发的组合。",
-      "primary_source": "NAMING 在 Olive Young 的品牌店",
-      "primary_url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A004751",
+      "headline": "APR 公布面向医疗机构的首款美容设备",
+      "summary": "APR 宣布将在12月1日推出基于高强度聚焦超声的 medicube MAXTRI，面向医院及诊所。",
+      "why_it_matters": "APR 将 medicube 从家用美容仪延伸到医疗机构渠道。",
+      "primary_source": "APR",
+      "primary_url": "https://apr.teamblog.io/maxtri-launching",
       "independent_source_count": 1,
       "evidence_has_primary": true,
       "verification_status": "verified",
       "evidence_sources": [
         {
-          "name": "NAMING 在 Olive Young 的品牌店",
-          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A004751",
+          "name": "APR",
+          "url": "https://apr.teamblog.io/maxtri-launching",
           "kind": "primary"
         },
         {
-          "name": "Shared Cosmetic",
-          "url": "https://sharedcosmetic.com/news/launches/47",
+          "name": "联合Infomax",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447148",
           "kind": "independent"
         }
       ]
     },
     {
-      "event_id": "espoir-derma-cover-awards-kit-20261130",
-      "section": "beauty",
-      "domain": "beauty",
-      "category": "韩国彩妆套装",
-      "quality_level": "常规更新",
-      "published_at": "2026-11-30T08:50:10+09:00",
-      "headline": "espoir 推出 Derma Cover BB 霜限量组合",
-      "summary": "espoir 为两款 BB 霜色号分别推出限量套装，内含 BB 霜正装、遮瑕正装和两支迷你 BB 霜。",
-      "why_it_matters": "同款底妆用不同色号覆盖客群，并通过遮瑕正装带动搭配购买。",
-      "primary_source": "Olive Young 商品页",
-      "primary_url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004772",
-      "independent_source_count": 1,
-      "evidence_has_primary": true,
-      "verification_status": "verified",
-      "evidence_sources": [
-        {
-          "name": "Olive Young 商品页",
-          "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004772",
-          "kind": "primary"
-        },
-        {
-          "name": "Law Issue",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202611300849199844204ead0791_12",
-          "kind": "independent"
-        }
-      ]
-    },
-    {
-      "event_id": "openai-apple-counterclaims-20261127",
+      "event_id": "aws-quick-productivity-apps-20261130",
+      "published_at": "2026-11-30T10:00:00Z",
+      "headline": "AWS 公布 Quick 文档、表格和演示工具",
+      "summary": "AWS 计划在12月开放 Quick Docs 预览，并在2027年1月开放 Quick Sheets 和 Quick Slides 预览。新工具支持连接业务数据，并让 AI 提出可追溯到来源的修改建议。",
+      "why_it_matters": "运营团队可以关注表格与源数据的连接方式，以及建议能否保留清晰的审批记录。",
+      "category": "AI 办公",
+      "primary_source": "Amazon",
+      "primary_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
       "section": "ai",
       "domain": "ai",
-      "category": "AI 硬件",
       "quality_level": "常规更新",
-      "published_at": "2026-11-27T18:42:00Z",
-      "headline": "OpenAI 就 AI 硬件相关争议对 Apple 提出反诉",
-      "summary": "OpenAI 于美国当地时间11月27日向加州联邦法院提交反诉，指控 Apple 涉及商业秘密及供应商合作限制。Apple 否认相关指控，争议尚待法院裁决。",
-      "why_it_matters": "案件涉及 AI 个人终端开发及其硬件供应链。",
-      "primary_source": "美国加州北区联邦法院案卷",
-      "primary_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0.pdf",
       "independent_source_count": 1,
       "evidence_has_primary": true,
       "verification_status": "verified",
       "evidence_sources": [
         {
-          "name": "美国加州北区联邦法院案卷",
-          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0.pdf",
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
           "kind": "primary"
         },
         {
           "name": "Reuters",
-          "url": "https://au.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-4799208",
+          "url": "https://www.investing.com/news/stock-market-news/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-5055098",
           "kind": "independent"
         }
       ]
     },
     {
-      "event_id": "shopify-black-friday-ai-referrals-20261128",
+      "event_id": "anthropic-next-model-pretraining-delay-20261130",
+      "published_at": "2026-11-30T22:00:06Z",
+      "headline": "Anthropic 将下一款模型的预训练推迟至少六周",
+      "summary": "Anthropic 首席执行官 Dario Amodei 表示，公司把下一款模型的预训练从11月推迟到最早2027年1月，以加强模型权重的安全保护和改进对齐。",
+      "why_it_matters": "这一决定反映了安全与对齐审查对模型开发排期的影响。",
+      "category": "AI 行业",
+      "primary_source": "Dario Amodei",
+      "primary_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "section": "ai",
       "domain": "ai",
-      "category": "AI 导购",
       "quality_level": "常规更新",
-      "published_at": "2026-11-28T12:00:00Z",
-      "headline": "Shopify 公布黑五数据，AI 导流接近平时的 5.7 倍",
-      "summary": "Shopify 公布黑五商家销售额为76亿美元，同比增长21%。据 Shopify 公布的数据和 Digital Commerce 360 报道，黑五当天 AI 引荐流量接近平时的5.7倍。",
-      "why_it_matters": "这组数据可用于观察促销高峰的 AI 获客，销售同比与 AI 流量相对平时的倍数口径各自独立。",
-      "primary_source": "Shopify 总裁 Harley Finkelstein",
-      "primary_url": "https://uk.linkedin.com/company/shopify/",
       "independent_source_count": 1,
       "evidence_has_primary": true,
       "verification_status": "verified",
       "evidence_sources": [
         {
-          "name": "Shopify 总裁 Harley Finkelstein",
-          "url": "https://uk.linkedin.com/company/shopify/",
+          "name": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
           "kind": "primary"
         },
         {
-          "name": "Digital Commerce 360",
-          "url": "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
           "kind": "independent"
         }
       ]
