@@ -1,10 +1,5 @@
 {
-  "status": "updated",
-  "checked_at": "2026-12-04T15:43:39.916246+08:00",
-  "item_count": 5,
-  "latest_event_date": "2026-12-03",
-  "coverage": {
-    "beauty": true,
-    "ai": true
-  }
+  "status": "retained",
+  "checked_at": "2026-12-04T16:04:52.232Z",
+  "item_count": 0
 }
