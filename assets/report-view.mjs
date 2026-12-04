@@ -247,16 +247,17 @@ function targetView(value, target, timeProgress) {
 }
 
 function renderUnit(unit, report, day, progress, showMondayWeekend) {
+  const hueCutoff = report.coverage?.hue_through;
   const card = element('article', { className: 'card unit' });
   addText(card, 'div', unit.brand, 'unit-name');
   const sales = element('div', { className: 'sales' });
   for (const [label, value, note] of [
     ['当日净销售额', unit.daily_net_sales, report.report_date],
-    ['本月累计净销售额', unit.month_net_sales, `截至${day}日`],
+    ['本月累计净销售额', unit.month_net_sales, hueCutoff ? `截至 ${hueCutoff}` : `截至${day}日`],
   ]) {
     const metric = element('div', { className: 'metric' });
     addText(metric, 'div', label, 'label');
-    addText(metric, 'div', money(value), 'money');
+    addText(metric, 'div', report.coverage && value == null ? '数据缺失' : money(value), 'money');
     addText(metric, 'div', note, 'subtle');
     sales.append(metric);
   }
@@ -326,7 +327,7 @@ function fillBrandRows(body, brands, progress, report, showMondayWeekend) {
     const row = element('tr');
     addCell(row, index + 1);
     addCell(row, brand.brand);
-    addCell(row, money(brand.daily_net_sales), 'money-cell');
+    addCell(row, report.coverage && brand.daily_net_sales == null ? '数据缺失' : money(brand.daily_net_sales), 'money-cell');
     addCell(row, money(brand.month_net_sales), 'money-cell');
     addMetricCell(row, brand.weekday_net_sales, money);
     for (const [, result, formatter] of weekendMetricItems(brand, report, showMondayWeekend)) {
@@ -397,18 +398,20 @@ function renderOngredientsChannels(report) {
     section.append(card);
     return section;
   }
+  const partial = Boolean(report.coverage?.feishu_missing);
+  const channelMoney = (value) => partial && value == null ? '数据缺失' : money(value);
 
   const summary = element('div', { className: 'channel-summary' });
   const lead = element('div', { className: 'channel-lead' });
   addText(lead, 'div', channelData.brand, 'channel-brand');
-  addText(lead, 'div', channelData.unsplit_rows?.length
+  addText(lead, 'div', partial ? report.coverage.feishu_missing : channelData.unsplit_rows?.length
     ? '达人、自营合计仅含已拆分部分，小红书已计入。未拆分渠道单列支付总计，不分配到达人或自营，不重复计入 Hue 净销售。'
     : '飞书达人和自营按四个平台合计，不重复计入韩国事业部净销售额。小红书同时单列明细，已计入上方达人和自营总计。', 'channel-note');
   const kpis = element('div', { className: 'channel-kpis' });
   for (const [label, value] of [['达人', channelData.dabo_sales], ['自营', channelData.self_operated_sales]]) {
     const kpi = element('div', { className: 'channel-kpi' });
     addText(kpi, 'div', label, 'channel-kpi-label');
-    addText(kpi, 'div', money(value), 'channel-kpi-value primary');
+    addText(kpi, 'div', channelMoney(value), 'channel-kpi-value primary');
     kpis.append(kpi);
   }
   summary.append(lead, kpis);
@@ -445,11 +448,11 @@ function renderOngredientsChannels(report) {
     const details = element('details', { className: `channel-platform${platform === '小红书' ? ' channel-platform-extra' : ''}` });
     const summaryNode = element('summary');
     addText(summaryNode, 'span', platform, 'channel-platform-title');
-    addText(summaryNode, 'span', platform === '小红书' ? '独立展示 · 已计入达人 / 自营总计' : '跨境 / 内贸明细', 'channel-platform-hint');
+    addText(summaryNode, 'span', !partial && platform === '小红书' ? '独立展示 · 已计入达人 / 自营总计' : '渠道明细', 'channel-platform-hint');
     addText(
       summaryNode,
       'span',
-      `${platformUnsplit.length ? platformRows.map(row => channelScope(row, platform)).join(' / ') + '：' : ''}达人 ${money(sumChannelRows(platformRows, 'dabo_sales'))} · 自营 ${money(sumChannelRows(platformRows, 'self_operated_sales'))}`,
+      `${platformUnsplit.length ? platformRows.map(row => channelScope(row, platform)).join(' / ') + '：' : ''}达人 ${channelMoney(sumChannelRows(platformRows, 'dabo_sales'))} · 自营 ${channelMoney(sumChannelRows(platformRows, 'self_operated_sales'))}`,
       'channel-platform-values',
     );
     for (const row of platformUnsplit) {
@@ -460,8 +463,8 @@ function renderOngredientsChannels(report) {
     platformRows.forEach((row) => {
       const tableRow = element('tr');
       addCell(tableRow, channelScope(row, platform));
-      addCell(tableRow, money(row.dabo_sales), 'money-cell');
-      addCell(tableRow, money(row.self_operated_sales), 'money-cell');
+      addCell(tableRow, channelMoney(row.dabo_sales), 'money-cell');
+      addCell(tableRow, channelMoney(row.self_operated_sales), 'money-cell');
       body.append(tableRow);
     });
     platformUnsplit.forEach((row) => {
@@ -690,7 +693,7 @@ export function renderReport(root, report, options = {}) {
   addText(
     heading,
     'div',
-    `Hue 销售数据日 ${report.report_date}${collectedAt ? ` · 采集 ${collectedAt}` : ''}（北京时间）`,
+    report.coverage?.notice ?? `Hue 销售数据日 ${report.report_date}${collectedAt ? ` · 采集 ${collectedAt}` : ''}（北京时间）`,
     'meta',
   );
   const headActions = element('div', { className: 'head-actions' });

@@ -1,144 +1,144 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T02:43:36.263Z",
+  "generated_at": "2026-12-04T15:43:39.916246+08:00",
   "items": [
     {
-      "event_id": "mfds-cosmetic-advertising-guidance-20261130",
+      "event_id": "ktc-amorepacific-safety-mou-20261203",
       "section": "featured",
+      "headline": "KTC 与爱茉莉太平洋公布皮肤研究和安全评估合作",
+      "primary_url": "https://www.ktc.re.kr/web_united/board/view_season_02.asp?pagen=590&sno=4372",
       "domain": "beauty",
-      "category": "韩国美妆监管",
+      "category": "美妆动态",
       "quality_level": "重点动态",
-      "published_at": "2026-11-30T11:00:00+09:00",
-      "headline": "韩国食药处修订化妆品标签与广告指引",
-      "summary": "韩国食药处11月30日发布修订指引，明确可能被误读为医疗功效或人体改善的宣传用语示例，并细化成分含量和浓度的标注方式。",
-      "why_it_matters": "韩国市场的商品详情、广告及直播文案可依据修订指引复核功效措辞与成分标注。",
-      "primary_source": "韩国食药处",
-      "primary_url": "https://www.mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50552&srchFr=&srchTo=&srchTp=&srchWord=",
-      "independent_source_count": 1,
-      "evidence_has_primary": true,
+      "published_at": "2026-12-03T14:08:00+09:00",
+      "primary_source": "KTC",
+      "summary": "KTC 与爱茉莉太平洋签署合作协议，范围包括新原料研究、安全评估与海外法规应对。",
+      "why_it_matters": "关注韩国美妆企业前置安全评估的做法。",
       "verification_status": "verified",
+      "evidence_has_primary": true,
+      "independent_source_count": 1,
       "evidence_sources": [
         {
-          "name": "韩国食药处",
-          "url": "https://www.mfds.go.kr/brd/m_99/view.do?company_cd=&company_nm=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=50552&srchFr=&srchTo=&srchTp=&srchWord=",
-          "kind": "primary"
+          "kind": "primary",
+          "name": "KTC",
+          "url": "https://www.ktc.re.kr/web_united/board/view_season_02.asp?pagen=590&sno=4372"
         },
         {
-          "name": "韩联社",
-          "url": "https://www.yna.co.kr/amp/view/AKR20261130070100017",
-          "kind": "independent"
+          "kind": "independent",
+          "name": "独立媒体",
+          "url": "https://www.etnews.com/20261203000290"
         }
       ]
     },
     {
-      "event_id": "kuoca-dark-cherry-rum-launch-20261130",
+      "event_id": "curel-barrier-mist-announcement-20261202",
       "section": "beauty",
+      "headline": "花王公布珂润屏障喷雾上市计划",
+      "primary_url": "https://www.kao.com/jp/newsroom/news/release/2026/20261202-001/",
       "domain": "beauty",
-      "category": "韩国香氛新品",
-      "quality_level": "常规更新",
-      "published_at": "2026-11-30T11:16:01+09:00",
-      "headline": "KUOCA 首发 Dark Cherry Rum 浓香水",
-      "summary": "KUOCA 于11月30日在品牌官网和现代百货首尔店首发这款香水。官网标注规格50毫升，售价15万韩元。",
-      "why_it_matters": "品牌以自营电商和精选百货门店同步首发，兼顾线上成交和线下试香。",
-      "primary_source": "KUOCA",
-      "primary_url": "https://m.kuoca.com/product/detail.html?product_no=416",
-      "independent_source_count": 1,
-      "evidence_has_primary": true,
+      "category": "美妆动态",
+      "quality_level": "行业动态",
+      "published_at": "2026-12-02T17:05:00+09:00",
+      "primary_source": "花王",
+      "summary": "花王公布珂润角层屏障喷雾，计划于 2027 年 2 月 6 日先在日本上市，随后逐步拓展亚洲等市场。",
+      "why_it_matters": "可跟踪敏感肌喷雾品类及区域上市节奏。",
       "verification_status": "verified",
+      "evidence_has_primary": true,
+      "independent_source_count": 1,
       "evidence_sources": [
         {
-          "name": "KUOCA",
-          "url": "https://m.kuoca.com/product/detail.html?product_no=416",
-          "kind": "primary"
+          "kind": "primary",
+          "name": "花王",
+          "url": "https://www.kao.com/jp/newsroom/news/release/2026/20261202-001/"
         },
         {
-          "name": "Edaily",
-          "url": "https://www4.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02181206645650968",
-          "kind": "independent"
+          "kind": "independent",
+          "name": "独立媒体",
+          "url": "https://smp.sankei.co.jp/dsc/snews/web/economy/261202/xx-20261202-5O2JRWTAQNJYZGHO4BLVBR45WI_1.html"
         }
       ]
     },
     {
-      "event_id": "apr-medicube-maxtri-announcement-20261129",
+      "event_id": "anua-serum-tokyo-popup-20261202",
       "section": "beauty",
+      "headline": "Anua 东京快闪于 12 月 2 日开场",
+      "primary_url": "https://www.cosme.net/beautist/article/2713689",
       "domain": "beauty",
-      "category": "韩国美妆企业",
-      "quality_level": "常规更新",
-      "published_at": "2026-11-29T00:00:00+09:00",
-      "headline": "APR 公布面向医疗机构的首款美容设备",
-      "summary": "APR 宣布将在12月1日推出基于高强度聚焦超声的 medicube MAXTRI，面向医院及诊所。",
-      "why_it_matters": "APR 将 medicube 从家用美容仪延伸到医疗机构渠道。",
-      "primary_source": "APR",
-      "primary_url": "https://apr.teamblog.io/maxtri-launching",
-      "independent_source_count": 1,
-      "evidence_has_primary": true,
+      "category": "美妆动态",
+      "quality_level": "行业动态",
+      "published_at": "2026-12-02T11:00:00+09:00",
+      "primary_source": "@cosme",
+      "summary": "Anua 以 PDRN 精华为核心，在东京 @cosme 启动线下体验活动，东京站持续至 12 月 8 日。",
+      "why_it_matters": "可观察韩国护肤品牌在日本以核心单品做线下体验的方式。",
       "verification_status": "verified",
+      "evidence_has_primary": true,
+      "independent_source_count": 1,
       "evidence_sources": [
         {
-          "name": "APR",
-          "url": "https://apr.teamblog.io/maxtri-launching",
-          "kind": "primary"
+          "kind": "primary",
+          "name": "@cosme",
+          "url": "https://www.cosme.net/beautist/article/2713689"
         },
         {
-          "name": "联合Infomax",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447148",
-          "kind": "independent"
+          "kind": "independent",
+          "name": "独立媒体",
+          "url": "https://tokila.jp/news-1007164/"
         }
       ]
     },
     {
-      "event_id": "aws-quick-productivity-apps-20261130",
-      "published_at": "2026-11-30T10:00:00Z",
-      "headline": "AWS 公布 Quick 文档、表格和演示工具",
-      "summary": "AWS 计划在12月开放 Quick Docs 预览，并在2027年1月开放 Quick Sheets 和 Quick Slides 预览。新工具支持连接业务数据，并让 AI 提出可追溯到来源的修改建议。",
-      "why_it_matters": "运营团队可以关注表格与源数据的连接方式，以及建议能否保留清晰的审批记录。",
-      "category": "AI 办公",
+      "event_id": "aws-bedrock-gateway-20261201",
+      "section": "ai",
+      "headline": "Amazon Bedrock 网关及智能路由进入限量预览",
+      "primary_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+      "domain": "ai",
+      "category": "AI 动态",
+      "quality_level": "行业动态",
+      "published_at": "2026-12-01T16:30:00Z",
+      "primary_source": "AWS",
+      "summary": "AWS 宣布 Bedrock Gateway 和智能路由进入限量预览，支持模型访问和预算控制。",
+      "why_it_matters": "对采用多个模型的团队，预算控制和选模可在网关层统一管理。",
+      "verification_status": "verified",
+      "evidence_has_primary": true,
+      "independent_source_count": 1,
+      "evidence_sources": [
+        {
+          "kind": "primary",
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+        },
+        {
+          "kind": "independent",
+          "name": "独立媒体",
+          "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-eyes-ai-cost-savings-with-new-cost-controls-and-smart-model-routing-in-amazon-bedrock"
+        }
+      ]
+    },
+    {
+      "event_id": "amazon-ergo-20261201",
+      "section": "ai",
+      "headline": "亚马逊公布开放权重模型 Ergo",
+      "primary_url": "https://www.aboutamazon.com/amazon-ergo",
+      "domain": "ai",
+      "category": "AI 动态",
+      "quality_level": "行业动态",
+      "published_at": "2026-12-01T17:45:04Z",
       "primary_source": "Amazon",
-      "primary_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "section": "ai",
-      "domain": "ai",
-      "quality_level": "常规更新",
-      "independent_source_count": 1,
-      "evidence_has_primary": true,
+      "summary": "亚马逊公布面向软件工程和智能体任务的开放权重模型 Ergo，同时提供 Bedrock 服务。",
+      "why_it_matters": "为评估可自部署及托管的企业模型提供了新选项。",
       "verification_status": "verified",
+      "evidence_has_primary": true,
+      "independent_source_count": 1,
       "evidence_sources": [
         {
+          "kind": "primary",
           "name": "Amazon",
-          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-          "kind": "primary"
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.investing.com/news/stock-market-news/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-5055098",
-          "kind": "independent"
-        }
-      ]
-    },
-    {
-      "event_id": "anthropic-next-model-pretraining-delay-20261130",
-      "published_at": "2026-11-30T22:00:06Z",
-      "headline": "Anthropic 将下一款模型的预训练推迟至少六周",
-      "summary": "Anthropic 首席执行官 Dario Amodei 表示，公司把下一款模型的预训练从11月推迟到最早2027年1月，以加强模型权重的安全保护和改进对齐。",
-      "why_it_matters": "这一决定反映了安全与对齐审查对模型开发排期的影响。",
-      "category": "AI 行业",
-      "primary_source": "Dario Amodei",
-      "primary_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "section": "ai",
-      "domain": "ai",
-      "quality_level": "常规更新",
-      "independent_source_count": 1,
-      "evidence_has_primary": true,
-      "verification_status": "verified",
-      "evidence_sources": [
-        {
-          "name": "Dario Amodei",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "kind": "primary"
-        },
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/ef0593546fb705014b86591e35887f81",
-          "kind": "independent"
+          "kind": "independent",
+          "name": "独立媒体",
+          "url": "https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model"
         }
       ]
     }
