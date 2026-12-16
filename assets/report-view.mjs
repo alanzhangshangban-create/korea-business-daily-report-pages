@@ -455,8 +455,9 @@ function renderOngredientsChannels(report) {
       `${platformUnsplit.length ? platformRows.map(row => channelScope(row, platform)).join(' / ') + '：' : ''}达人 ${channelMoney(sumChannelRows(platformRows, 'dabo_sales'))} · 自营 ${channelMoney(sumChannelRows(platformRows, 'self_operated_sales'))}`,
       'channel-platform-values',
     );
+    const paymentAmount = (row) => platform === '快手' && row.payment_total == null ? '-' : money(row.payment_total);
     for (const row of platformUnsplit) {
-      addText(summaryNode, 'span', `${channelScope(row, platform)}：支付总计 ${money(row.payment_total)}（达人、自营未拆分）`, 'channel-platform-values');
+      addText(summaryNode, 'span', `${channelScope(row, platform)}：支付总计 ${paymentAmount(row)}（达人、自营未拆分）`, 'channel-platform-values');
     }
     details.append(summaryNode);
     const { wrap, body } = createTable(['业务线', '达人金额', '自营金额']);
@@ -470,7 +471,7 @@ function renderOngredientsChannels(report) {
     platformUnsplit.forEach((row) => {
       const tableRow = element('tr');
       addCell(tableRow, channelScope(row, platform));
-      const totalCell = element('td', { text: `支付总计 ${money(row.payment_total)}（达人、自营未拆分）`, className: 'money-cell' });
+      const totalCell = element('td', { text: `支付总计 ${paymentAmount(row)}（达人、自营未拆分）`, className: 'money-cell' });
       totalCell.colSpan = 2;
       tableRow.append(totalCell);
       body.append(tableRow);
