@@ -39,24 +39,24 @@ function element(tag, options = {}) {
 }
 
 function money(value) {
-  if (value === null || value === undefined) return '暂无';
+  if (value === null || value === undefined) return '-';
   return `${new Intl.NumberFormat('zh-CN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(Number(value) / 10000)}万`;
 }
 
 function percent(value) {
-  if (value === null || value === undefined) return '暂无';
+  if (value === null || value === undefined) return '-';
   return new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 1 }).format(Number(value));
 }
 
 function percentagePoints(value) {
-  if (value === null || value === undefined) return '暂无';
+  if (value === null || value === undefined) return '-';
   const formatted = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 1 }).format(Number(value) * 100);
   return `${Number(value) >= 0 ? '+' : ''}${formatted}个百分点`;
 }
 
 const stateLabels = {
   READY: '可用',
-  NEEDS_DATA: '待补数据',
+  NEEDS_DATA: '-',
   NOT_COMPARABLE: '不可比',
   NO_TARGET: '无独立目标',
   WORKDAY_ONLY: '仅工作日',
@@ -67,6 +67,7 @@ function weekendSalesLabel(reportDate, result) {
   const weekdayFromMonday = (date.getUTCDay() + 6) % 7;
   const usesPreviousWeekend = result?.detail?.startsWith('上周末')
     || (result?.status === 'WORKDAY_ONLY' && weekdayFromMonday < 5);
+  if (date.getUTCDay() === 6 && !usesPreviousWeekend) return '周六净销售';
   return usesPreviousWeekend ? '上周末净销售' : '本周周末净销售';
 }
 
@@ -103,7 +104,7 @@ function metricView(result, formatter = percent) {
     return value;
   }
   const link = element('span', {
-    text: stateLabels[result?.status] ?? '待补数据',
+    text: stateLabels[result?.status] ?? '-',
     className: 'metric-link',
   });
   link.title = result?.detail ?? '指标暂不可用';
@@ -257,7 +258,7 @@ function renderUnit(unit, report, day, progress, showMondayWeekend) {
   ]) {
     const metric = element('div', { className: 'metric' });
     addText(metric, 'div', label, 'label');
-    addText(metric, 'div', report.coverage && value == null ? '数据缺失' : money(value), 'money');
+    addText(metric, 'div', report.coverage && value == null ? '-' : money(value), 'money');
     addText(metric, 'div', note, 'subtle');
     sales.append(metric);
   }
@@ -327,7 +328,7 @@ function fillBrandRows(body, brands, progress, report, showMondayWeekend) {
     const row = element('tr');
     addCell(row, index + 1);
     addCell(row, brand.brand);
-    addCell(row, report.coverage && brand.daily_net_sales == null ? '数据缺失' : money(brand.daily_net_sales), 'money-cell');
+    addCell(row, report.coverage && brand.daily_net_sales == null ? '-' : money(brand.daily_net_sales), 'money-cell');
     addCell(row, money(brand.month_net_sales), 'money-cell');
     addMetricCell(row, brand.weekday_net_sales, money);
     for (const [, result, formatter] of weekendMetricItems(brand, report, showMondayWeekend)) {
@@ -349,7 +350,7 @@ function fillStoreRows(body, stores, progress) {
   body.replaceChildren();
   if (!stores.length) {
     const row = element('tr');
-    const cell = element('td', { text: '当前筛选范围没有大店', className: 'empty' });
+    const cell = element('td', { text: '-', className: 'empty' });
     cell.colSpan = 13;
     row.append(cell);
     body.append(row);
@@ -399,7 +400,7 @@ function renderOngredientsChannels(report) {
     return section;
   }
   const partial = Boolean(report.coverage?.feishu_missing);
-  const channelMoney = (value) => partial && value == null ? '数据缺失' : money(value);
+  const channelMoney = (value) => partial && value == null ? '-' : money(value);
 
   const summary = element('div', { className: 'channel-summary' });
   const lead = element('div', { className: 'channel-lead' });
@@ -432,7 +433,7 @@ function renderOngredientsChannels(report) {
     ]) {
       const item = element('div', { className: 'comparison-item weekend-card' });
       addText(item, 'div', label, 'comparison-label');
-      addText(item, 'div', value == null ? '待补数据' : money(value), 'comparison-value');
+      addText(item, 'div', value == null ? '-' : money(value), 'comparison-value');
       strip.append(item);
     }
     if (weekend.missing_dates?.length) addText(strip, 'div', `缺 ${weekend.missing_dates.join('、')} 净收入`, 'channel-note');
@@ -480,6 +481,11 @@ function renderOngredientsChannels(report) {
     grid.append(details);
   }
   card.append(grid);
+  for (const row of channelData.unsplit_rows ?? []) {
+    if (row.date === channelData.report_date && !platformForChannelRow(row)) {
+      addText(card, 'div', row.store_or_account + ' · 支付总计 ' + channelMoney(row.payment_total) + '（达人、自营未拆分）', 'channel-meta');
+    }
+  }
   section.append(card);
   return section;
 }
@@ -691,10 +697,14 @@ export function renderReport(root, report, options = {}) {
   addText(heading, 'div', 'KOREA BUSINESS DAILY REPORT', 'eyebrow');
   addText(heading, 'h1', '韩国事业部日报');
   const collectedAt = report.refresh_metadata?.collected_at;
+  const channelDate = report.ongredients_channels?.report_date;
+  const sourceDates = channelDate && channelDate !== report.report_date
+    ? 'Hue 销售截至 ' + report.report_date + ' · 飞书达人和自营截至 ' + channelDate
+    : null;
   addText(
     heading,
     'div',
-    report.coverage?.notice ?? `Hue 销售数据日 ${report.report_date}${collectedAt ? ` · 采集 ${collectedAt}` : ''}（北京时间）`,
+    report.coverage?.notice ?? sourceDates ?? `Hue 销售数据日 ${report.report_date}${collectedAt ? ` · 采集 ${collectedAt}` : ''}（北京时间）`,
     'meta',
   );
   const headActions = element('div', { className: 'head-actions' });
