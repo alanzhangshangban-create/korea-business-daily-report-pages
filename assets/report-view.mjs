@@ -445,6 +445,11 @@ function renderOngredientsChannels(report) {
   const grid = element('div', { className: 'channel-platform-grid' });
   for (const platform of ['天猫', '抖音', '快手', '小红书']) {
     const platformRows = rows.filter((row) => platformForChannelRow(row) === platform);
+    const platformTotal = key => {
+      const known = platformRows.filter(row => row[key] != null);
+      if (!partial || !known.length || known.length === platformRows.length) return channelMoney(sumChannelRows(platformRows, key));
+      return channelMoney(sumChannelRows(known, key)) + '（已填）';
+    };
     const platformUnsplit = unsplitRows.filter((row) => platformForChannelRow(row) === platform);
     const details = element('details', { className: `channel-platform${platform === '小红书' ? ' channel-platform-extra' : ''}` });
     const summaryNode = element('summary');
@@ -453,7 +458,7 @@ function renderOngredientsChannels(report) {
     addText(
       summaryNode,
       'span',
-      `${platformUnsplit.length ? platformRows.map(row => channelScope(row, platform)).join(' / ') + '：' : ''}达人 ${channelMoney(sumChannelRows(platformRows, 'dabo_sales'))} · 自营 ${channelMoney(sumChannelRows(platformRows, 'self_operated_sales'))}`,
+      `${platformUnsplit.length ? platformRows.map(row => channelScope(row, platform)).join(' / ') + '：' : ''}达人 ${platformTotal('dabo_sales')} · 自营 ${platformTotal('self_operated_sales')}`,
       'channel-platform-values',
     );
     const paymentAmount = (row) => platform === '快手' && row.payment_total == null ? '-' : money(row.payment_total);
@@ -699,12 +704,12 @@ export function renderReport(root, report, options = {}) {
   const collectedAt = report.refresh_metadata?.collected_at;
   const channelDate = report.ongredients_channels?.report_date;
   const sourceDates = channelDate && channelDate !== report.report_date
-    ? 'Hue 销售截至 ' + report.report_date + ' · 飞书达人和自营截至 ' + channelDate
-    : null;
+    ? ' · 飞书达人和自营截至 ' + channelDate
+    : '';
   addText(
     heading,
     'div',
-    report.coverage?.notice ?? sourceDates ?? `Hue 销售数据日 ${report.report_date}${collectedAt ? ` · 采集 ${collectedAt}` : ''}（北京时间）`,
+    report.coverage?.notice ?? `Hue 销售数据日 ${report.report_date}${sourceDates}${collectedAt ? ` · 采集 ${collectedAt}` : ''}（北京时间）`,
     'meta',
   );
   const headActions = element('div', { className: 'head-actions' });
