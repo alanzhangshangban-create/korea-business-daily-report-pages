@@ -1,5 +1,32 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T14:51:50+08:00",
-  "items": []
+  "generated_at": "2026-12-30T13:53:15+08:00",
+  "items": [
+    {
+      "event_id": "clio-oliveyoung-harry-potter-20261228",
+      "section": "industry",
+      "category": "韩妆新品",
+      "korea_related": true,
+      "headline": "珂莱欧计划 12 月 31 日推出哈利·波特联名彩妆",
+      "summary": "韩国经济电视台 12 月 28 日报道，珂莱欧计划推出 27 款联名彩妆。Olive Young 韩国品牌馆已列出气垫、眼影盘和唇釉，部分套装配有主题赠品。",
+      "why_it_matters": "可对比韩国渠道联名套装与常规款的销量和转化率，观察主题赠品对购买选择的影响。",
+      "published_at": "2026-12-28T13:46:00+09:00",
+      "primary_source": "Olive Young 韩国珂莱欧品牌馆",
+      "primary_url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000172",
+      "verification_status": "verified",
+      "evidence_has_primary": true,
+      "evidence_sources": [
+        {
+          "kind": "primary",
+          "name": "Olive Young 韩国品牌馆",
+          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000172"
+        },
+        {
+          "kind": "independent",
+          "name": "韩国经济电视台 12 月 28 日报道",
+          "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280096"
+        }
+      ]
+    }
+  ]
 }
