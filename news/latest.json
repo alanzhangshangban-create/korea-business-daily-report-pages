@@ -1,30 +1,35 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T13:53:15+08:00",
+  "generated_at": "2026-12-31T13:44:56+08:00",
   "items": [
     {
-      "event_id": "clio-oliveyoung-harry-potter-20261228",
+      "event_id": "kftc-beauty-discount-advertising-20261230",
       "section": "industry",
-      "category": "韩妆新品",
+      "category": "韩妆监管",
       "korea_related": true,
-      "headline": "珂莱欧计划 12 月 31 日推出哈利·波特联名彩妆",
-      "summary": "韩国经济电视台 12 月 28 日报道，珂莱欧计划推出 27 款联名彩妆。Olive Young 韩国品牌馆已列出气垫、眼影盘和唇釉，部分套装配有主题赠品。",
-      "why_it_matters": "可对比韩国渠道联名套装与常规款的销量和转化率，观察主题赠品对购买选择的影响。",
-      "published_at": "2026-12-28T13:46:00+09:00",
-      "primary_source": "Olive Young 韩国珂莱欧品牌馆",
-      "primary_url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000172",
+      "headline": "韩国公平交易委员会对六家美妆企业夸大折扣行为合计罚款 15.8 亿韩元",
+      "summary": "韩国公平交易委员会 12 月 30 日通报，d’Alba Global、东国制药等六家企业在网上销售化妆品和家用美容仪时虚高标示折前价，夸大折扣幅度。监管机构决定责令整改并公布处罚情况。",
+      "why_it_matters": "复核韩国线上促销时，可将商品页划线价、历史成交价和实际到手价逐一比对，并留存活动期间的价格记录。",
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "primary_source": "韩国公平交易委员会",
+      "primary_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795997&pWiseMinistry=ministryNews&repCode=C00001&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
       "verification_status": "verified",
       "evidence_has_primary": true,
       "evidence_sources": [
         {
           "kind": "primary",
-          "name": "Olive Young 韩国品牌馆",
-          "url": "https://www.oliveyoung.co.kr/store/display/getBrandShopDetail.do?onlBrndCd=A000172"
+          "name": "韩国公平交易委员会通报",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795997&pWiseMinistry=ministryNews&repCode=C00001&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
         },
         {
           "kind": "independent",
-          "name": "韩国经济电视台 12 月 28 日报道",
-          "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280096"
+          "name": "韩联社",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261230052200002"
+        },
+        {
+          "kind": "independent",
+          "name": "韩国 MBC",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10004216_36932.html"
         }
       ]
     }
